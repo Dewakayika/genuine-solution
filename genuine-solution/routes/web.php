@@ -9,6 +9,8 @@ Route::inertia('/', 'welcome', [
 
 Route::inertia('documentation', 'documentation')->name('documentation');
 
+
+
 Route::middleware(['auth', 'verified'])->group(function () {
     Route::inertia('dashboard', 'dashboard')->name('dashboard');
 });
